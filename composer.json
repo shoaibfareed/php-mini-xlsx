@@ -1,0 +1,12 @@
+{
+    "name": "mini/xlsx",
+    "description": "A minimal .xlsx writer for PHP. One file, no dependency, no PHP extension.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "classmap": ["src/"]
+    }
+}
